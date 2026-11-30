@@ -94,9 +94,11 @@ multis <- list(
                         subset(RO8,  patient == "P10"), "P10")
 )
 
-# P06 is the chronic-tolerant (CHR) patient; all others are febrile (FEB)
+# Correct a mislabelled P06 timepoint: all P06 samples are CHR
 multis[["P06"]]$condition <- "CHR"
-for (nm in setdiff(names(multis), "P06")) multis[[nm]]$condition <- "FEB"
+
+# Check: expect 5 CHR and 5 FEB participants
+print(table(sapply(multis, function(s) unique(s$condition))))
 
 
 # ---- 3. QC filtering ----

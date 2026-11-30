@@ -23,8 +23,8 @@ Input: per-run Seurat objects (`.rds`) produced upstream by HTO demultiplexing. 
 - **C14** — Day 14 (convalescent)
 
 Patient conditions:
-- **FEB** — febrile malaria (n = 9)
-- **CHR** — chronic tolerant (n = 1, patient P06)
+- **FEB**: febrile malaria (n = 5)
+- **CHR**: chronic tolerant (n = 5)
 
 ## Requirements
 
